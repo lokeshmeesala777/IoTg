@@ -459,7 +459,7 @@
         '<td>' + item.category + '</td>' +
         '<td>₹' + item.price + '</td>' +
         '<td>' + (item.inStock ? "In Stock" : "Out of Stock") + '</td>' +
-         <td><button class="btn" data-table="' + o.table + '" data-order="' + o.orderId + '" onclick="manualDispatch(Number(this.dataset.table), this.dataset.order)">Force Dispatch</button></td>' +
+        '<td><button class="btn btn-outline" onclick="toggleStock(' + item.id + ')">Toggle</button></td>' +
       '</tr>'
     ).join("");
 
@@ -470,7 +470,7 @@
         '<td>' + o.items + '</td>' +
         '<td>₹' + o.total + '</td>' +
         '<td>' + (o.paymentId || "VERIFIED") + '</td>' +
-        '<td><button class="btn" onclick="manualDispatch(' + o.table + ', ''+ o.orderId + '')">Force Dispatch</button></td>' +
+        '<td><button class="btn" onclick="manualDispatch(' + o.table + ', '' + o.orderId + '')">Force Dispatch</button></td>' +
       '</tr>'
     ).join("");
   }
