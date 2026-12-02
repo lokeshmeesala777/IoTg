@@ -470,7 +470,7 @@
         '<td>' + o.items + '</td>' +
         '<td>₹' + o.total + '</td>' +
         '<td>' + (o.paymentId || "VERIFIED") + '</td>' +
-        '<td><button class="btn" onclick="manualDispatch(' + o.table + ', '' + o.orderId + '')">Force Dispatch</button></td>' +
+        '<td><button class="btn" onclick="manualDispatch(' + o.table + ', \+ o.orderId + '')">Force Dispatch</button></td>' +
       '</tr>'
     ).join("");
   }
